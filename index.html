@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>китай ↔ узбекистан: что и куда едет</title>
+<style>
+:root{--bg:#fbf7f0;--fg:#1d1b18;--mut:#6a645a;--card:#fff;--line:#e6dfd2;--cn:#c8372d;--uz:#1c7f9e;--g:#b9b1a4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13110f;--fg:#f1ece3;--mut:#a59d90;--card:#1c1916;--line:#2e2a25;--cn:#ef6a5e;--uz:#4cb8d6;--g:#6f685d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#13110f;--fg:#f1ece3;--mut:#a59d90;--card:#1c1916;--line:#2e2a25;--cn:#ef6a5e;--uz:#4cb8d6;--g:#6f685d;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-transform:lowercase}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;align-items:center;overflow-x:auto;padding:10px 14px;white-space:nowrap}
+nav a{color:var(--mut);text-decoration:none;font-size:14px;padding:4px 10px;border-radius:99px}
+nav a:hover{background:var(--line);color:var(--fg)}
+nav button{margin-left:auto;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:99px;padding:4px 12px;cursor:pointer;font:inherit;font-size:14px}
+main{max-width:960px;margin:0 auto;padding:0 16px 40px}
+section{padding:36px 0 4px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:28px 0 12px;letter-spacing:-.02em}
+h2{font-size:clamp(22px,4vw,30px);margin:0 0 10px}
+h3{margin:0 0 6px;font-size:17px}
+p{margin:0 0 12px}
+.mut{color:var(--mut)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin:12px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.grid .card{margin:0}
+.card p{font-size:14.5px;margin:6px 0 0}
+.big{font-size:30px;font-weight:700;line-height:1.1;color:var(--cn)}
+.row{margin:14px 0}
+.lab{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.track{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin:5px 0}
+.bar{height:100%;border-radius:99px;transform-origin:left;animation:g 1s ease-out both}
+.cn,.y26{background:var(--cn)}.uz,.y25{background:var(--uz)}.y24{background:var(--g)}
+details summary{cursor:pointer;color:var(--mut);font-size:14px}
+details p{color:var(--mut);margin:6px 0 0}
+.chart{display:flex;gap:28px;align-items:flex-end;height:210px;margin:26px 0 6px}
+.grp{flex:1;display:flex;gap:6px;align-items:flex-end;height:100%;justify-content:center}
+.col{width:100%;max-width:58px;border-radius:8px 8px 0 0;position:relative;transform-origin:bottom;animation:u 1s ease-out both}
+.col b{position:absolute;top:-20px;left:50%;transform:translateX(-50%);font-size:12px;white-space:nowrap}
+.cap{display:flex;gap:28px}.cap span{flex:1;text-align:center;font-size:13px;color:var(--mut)}
+.leg{font-size:13px;color:var(--mut);text-align:center}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 12px}
+.split{display:flex;height:30px;border-radius:10px;overflow:hidden;color:#fff;font-weight:600;font-size:13px}
+.split i{font-style:normal;display:flex;align-items:center;padding:0 10px}
+.note{border-left:3px solid var(--line);padding-left:12px;color:var(--mut);font-size:14.5px}
+.tl{border-left:2px solid var(--line);margin:14px 0 14px 6px;padding-left:18px}
+.tl div{position:relative;margin-bottom:14px}
+.tl div::before{content:"";position:absolute;left:-25px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--cn)}
+.tl b{display:block}
+dl{margin:0}dt{font-weight:700;margin-top:10px}dd{margin:0;color:var(--mut)}
+a{color:var(--uz)}
+footer{color:var(--mut);font-size:13px;margin-top:28px}
+@keyframes g{from{transform:scaleX(0)}}
+@keyframes u{from{transform:scaleY(0)}}
+@media (prefers-reduced-motion:reduce){.bar,.col{animation:none}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#obzor">обзор</a><a href="#cn-uz">китай → уз</a><a href="#uz-cn">уз → китай</a><a href="#invest">стройки</a><a href="#future">будущее</a><a href="#slovar">словарик</a><a href="#src">источники</a>
+<button id="th" type="button">тема</button>
+</nav>
+<main>
+
+<section id="top">
+<p class="mut">большой разбор · данные на 2 декабря 2026</p>
+<h1>китай ↔ узбекистан: что и куда едет</h1>
+<p>здесь простыми словами и с цифрами разобрано, что китай продаёт узбекистану, что узбекистан продаёт китаю, кто что строит и что может появиться дальше. под каждым товаром есть кнопка «подробнее» — там объяснение.</p>
+<div class="grid">
+<div class="card"><div class="big">23%</div><p class="mut">доля китая во всей внешней торговле узбекистана (январь–август 2026). китай — номер один</p></div>
+<div class="card"><div class="big">$13,2 млрд</div><p class="mut">оборот между странами за январь–август 2026</p></div>
+<div class="card"><div class="big">6 000+</div><p class="mut">совместных предприятий и компаний с китайским капиталом в узбекистане</p></div>
+<div class="card"><div class="big">$30 млрд</div><p class="mut">цель по торговле, которую предложил узбекистан в августе 2026</p></div>
+</div>
+</section>
+
+<section id="obzor">
+<h2>1. как быстро растёт торговля</h2>
+<p>товарооборот — это всё, что страны продали друг другу (экспорт), плюс всё, что купили друг у друга (импорт). китай стал главным торговым партнёром узбекистана и обогнал россию: за январь–август 2026 оборот с китаем — $13,2 млрд, с россией — $9,2 млрд.</p>
+<div class="card">
+<h3>оборот узбекистана с китаем, млрд $</h3>
+<div class="chart">
+<div class="grp"><div class="col y24" style="height:49%"><b>5,9</b></div><div class="col y25" style="height:57%"><b>6,9</b></div><div class="col y26" style="height:79%"><b>9,5</b></div></div>
+<div class="grp"><div class="col y24" style="height:57%"><b>6,8</b></div><div class="col y25" style="height:70%"><b>8,4</b></div><div class="col y26" style="height:94%"><b>11,3</b></div></div>
+</div>
+<div class="cap"><span>январь–июнь</span><span>январь–июль</span></div>
+<p class="leg"><i class="y24"></i>2024<i class="y25"></i>2025<i class="y26"></i>2026</p>
+</div>
+<p>за первое полугодие 2026 оборот вырос примерно на 38% к тому же периоду 2025 года, а в первом квартале рост был ещё сильнее — 53%.</p>
+<div class="card">
+<h3>кто кому продаёт больше (1 квартал 2026)</h3>
+<div class="split"><i class="cn" style="width:86%">86%</i><i class="uz" style="width:14%"></i></div>
+<p class="mut">красное — китай → узбекистан, около $4,0 млрд. синее — узбекистан → китай, $0,64 млрд (14%). перекос примерно 6 к 1.</p>
+<p>это называется торговым дефицитом: узбекистан покупает у китая намного больше, чем продаёт. само по себе это не плохо — многое из купленного нужно для строек и заводов. но стороны прямо говорят о цели увеличить взаимные поставки, и об этом ниже.</p>
+</div>
+</section>
+
+<section id="cn-uz">
+<h2>2. что китай отправляет узбекистану</h2>
+<p>китай — «мировая фабрика», а узбекистан строит заводы, электростанции и дороги и покупает технику. главные группы товаров за 2024 год (по данным китайской таможни, млн $):</p>
+<div class="card">
+<div class="row"><div class="lab"><span>машины и оборудование</span><span>2 480</span></div><div class="track"><div class="bar cn" style="width:100%"></div></div><details><summary>подробнее</summary><p>станки, двигатели, насосы, котлы, промышленное и строительное оборудование — всё, на чём работают заводы и стройки.</p></details></div>
+<div class="row"><div class="lab"><span>автомобили и транспорт (кроме ж/д)</span><span>2 350</span></div><div class="track"><div class="bar cn" style="width:95%"></div></div><details><summary>подробнее</summary><p>легковые и грузовые машины, автобусы, запчасти, в том числе электромобили. часть машин уже собирают в самом узбекистане (например, byd), поэтому возможно, что в будущем будут ввозить больше деталей, а не готовых авто.</p></details></div>
+<div class="row"><div class="lab"><span>электротехника и электроника</span><span>2 320</span></div><div class="track"><div class="bar cn" style="width:94%"></div></div><details><summary>подробнее</summary><p>электрооборудование, кабели, трансформаторы, телефоны, бытовая техника и компоненты для электростанций.</p></details></div>
+<div class="row"><div class="lab"><span>пластмассы</span><span>546</span></div><div class="track"><div class="bar cn" style="width:22%"></div></div><details><summary>подробнее</summary><p>гранулы и изделия из пластика: для упаковки, труб, посуды и производства других товаров.</p></details></div>
+<div class="row"><div class="lab"><span>изделия из чёрных металлов и стали</span><span>513</span></div><div class="track"><div class="bar cn" style="width:21%"></div></div><details><summary>подробнее</summary><p>трубы, металлоконструкции, крепёж — материалы для строительства.</p></details></div>
+</div>
+<p class="note">для сравнения: по данным самого узбекистана, весь импорт из китая в 2024 году — $10,3 млрд (машины $2,5 млрд, электротехника $2,3 млрд, транспорт $1,7 млрд). цифры двух стран слегка расходятся из-за разных методик, цен и сроков учёта. и ещё контекст: по всем странам вместе машины и транспорт — около трети импорта узбекистана (33,8% в 2025 году).</p>
+</section>
+
+<section id="uz-cn">
+<h2>3. что узбекистан отправляет китаю</h2>
+<p>узбекистан продаёт китаю в основном сырьё и сельхозпродукцию. итог за 2024 год — около $2,0 млрд (по данным китайской таможни, млн $):</p>
+<div class="card">
+<div class="row"><div class="lab"><span>топливо (в основном газ)</span><span>726</span></div><div class="track"><div class="bar uz" style="width:100%"></div></div><details><summary>подробнее</summary><p>природный газ идёт по трубопроводу «центральная азия — китай». при этом сам узбекистан всё больше газа импортирует (январь–апрель 2026: +53,6%), поэтому объёмы экспорта газа дальше могут меняться.</p></details></div>
+<div class="row"><div class="lab"><span>медь</span><span>582</span></div><div class="track"><div class="bar uz" style="width:80%"></div></div><details><summary>подробнее</summary><p>металл, который добывают и перерабатывают в узбекистане. по оценке оэср, около 30% экспорта рафинированной меди идёт в китай, около 70% — в турцию.</p></details></div>
+<div class="row"><div class="lab"><span>хлопок и хлопковая пряжа</span><span>330</span></div><div class="track"><div class="bar uz" style="width:45%"></div></div><details><summary>подробнее</summary><p>исторически главный товар узбекистана. из хлопка можно делать и готовую одежду — об этом в разделе про будущее.</p></details></div>
+<div class="row"><div class="lab"><span>овощи и корнеплоды</span><span>90</span></div><div class="track"><div class="bar uz" style="width:12%"></div></div><details><summary>подробнее</summary><p>свежие и сухие овощи. рынок растёт: в 2025 году экспорт овощей и фруктов узбекистана во все страны вырос на 39% — до $2,0 млрд за 11 месяцев.</p></details></div>
+<div class="row"><div class="lab"><span>мясо и субпродукты</span><span>43</span></div><div class="track"><div class="bar uz" style="width:6%"></div></div><details><summary>подробнее</summary><p>небольшая, но заметная статья экспорта.</p></details></div>
+</div>
+<p class="note">узбекская статистика показывает меньше — $1,19 млрд за 2024 год: медь $529 млн, хлопок $286 млн, овощи $90 млн, мясо $46 млн, удобрения $16 млн. газа в этом списке не видно — вероятно, из-за этого итоговые суммы двух стран и расходятся. в первом квартале 2026 узбекистан продал китаю товаров на $642 млн.</p>
+</section>
+
+<section id="invest">
+<h2>4. не только товары: кто что строит</h2>
+<div class="grid">
+<div class="card"><h3>компании</h3><p>на китайские компании приходится около 30% всех предприятий с иностранным капиталом в узбекистане (29,8% на 1 августа 2026). всего таких совместных и китайских компаний — более 6 000.</p></div>
+<div class="card"><h3>электромобили</h3><p>завод byd в джизакской области выпускает электро- и гибридные машины с 2024 года: вложения около $160 млн, мощность — до 50 тыс. машин в год. 200 узбекских инженеров прошли обучение на заводах byd в китае.</p></div>
+<div class="card"><h3>энергетика</h3><p>китайские компании строят солнечные и ветровые станции. пример — ветровая станция на 500 мвт в самаркандской области (universal energy); турбины поставляют goldwind и envision.</p></div>
+<div class="card"><h3>деньги</h3><p>в конце 2025 года президент узбекистана говорил, что за год ожидается освоить более $15 млрд прямых китайских инвестиций. портфель текущих совместных проектов в августе 2026 оценивали примерно в $60 млрд.</p></div>
+</div>
+</section>
+
+<section id="future">
+<h2>5. что может быть дальше</h2>
+<p class="mut">это не прогноз: ниже — то, что заявили сами стороны, и то, что видно по стройкам и данным.</p>
+<div class="tl">
+<div><b>31 августа 2026</b>мирзиёев и си цзиньпин встретились на саммите шос в бишкеке. узбекистан предложил цель — $30 млрд торговли «в ближайшие годы». за 2025 год оборот приблизился к $18 млрд (так сказали стороны).</div>
+<div><b>конец 2026</b>на железной дороге китай — кыргызстан — узбекистан планируют выполнить около 22% всех работ.</div>
+<div><b>2027</b>в китае пройдёт третий саммит «китай — центральная азия»; мирзиёев пригласил си цзиньпина в узбекистан.</div>
+<div><b>2031</b>плановое открытие железной дороги: 523 км, а на кыргызском участке (около 305 км) — 29 тоннелей и 50 мостов. по замыслу, это ещё один сухопутный путь из китая на запад.</div>
+</div>
+<div class="grid">
+<div class="card"><h3>больше готовых товаров</h3><p>эксперты оэср советуют продавать не сырьё, а переработанное: медную проволоку вместо рафинированной меди, одежду и домашний текстиль вместо пряжи, сухофрукты, соки и консервы.</p></div>
+<div class="card"><h3>еда и сельхоз</h3><p>стороны хотят больше взаимных поставок промышленных и сельхозтоваров и больше участия узбекских компаний в китайских выставках.</p></div>
+<div class="card"><h3>делать, а не ввозить</h3><p>расширение завода byd и локализация (больше деталей — местные), новые китайские заводы в совместных промзонах.</p></div>
+<div class="card"><h3>энергия</h3><p>солнце, ветер и накопители, а также интерес узбекистана к мирному атому с участием китайских компаний.</p></div>
+<div class="card"><h3>добыча и химия</h3><p>приоритеты: добыча и переработка минералов, химия, металлургия, стройматериалы, цифровые технологии.</p></div>
+<div class="card"><h3>люди и туризм</h3><p>безвизовый режим уже действует, рассматривают больше рейсов. растёт обучение: школы «лу бань», институты конфуция, студенты в китае.</p></div>
+</div>
+<div class="card">
+<h3>вопросы, на которые пока нет ответа</h3>
+<p>сможет ли экспорт узбекистана в китай расти так же быстро, как импорт? сейчас перекос примерно 6 к 1.</p>
+<p>успеют ли перерабатывающие заводы появиться вовремя, чтобы продавать готовые товары, а не сырьё?</p>
+<p>уложится ли стройка железной дороги в срок? это горы, десятки тоннелей и мостов, а дата 2031 пока плановая.</p>
+</div>
+</section>
+
+<section id="slovar">
+<h2>словарик</h2>
+<dl>
+<dt>экспорт</dt><dd>то, что страна продаёт за границу.</dd>
+<dt>импорт</dt><dd>то, что страна покупает из-за границы.</dd>
+<dt>товарооборот</dt><dd>экспорт плюс импорт между двумя странами.</dd>
+<dt>торговый дефицит</dt><dd>когда страна покупает больше, чем продаёт.</dd>
+<dt>локализация</dt><dd>когда товар или его детали начинают делать внутри страны, а не ввозить готовыми.</dd>
+<dt>млрд $</dt><dd>миллиард долларов; 1 млрд = 1 000 млн.</dd>
+</dl>
+</section>
+
+<section id="src">
+<h2>источники</h2>
+<p class="note">общий оборот и доли — нацкомитет статистики узбекистана и trend.az (до августа 2026). структура товаров — данные оон comtrade за 2024 год через trading economics: это самая свежая разбивка по товарам для пары китай — узбекистан, поэтому цифры за разные периоды нельзя просто складывать. будущие планы — заявления сторон и публикации ниже.</p>
+<ul>
+<li><a href="https://stat.uz/img/press-relizlar/press_release_eng_p96270.pdf">нацкомитет статистики узбекистана, январь–июль 2026</a></li>
+<li><a href="https://www.trend.az/casia/uzbekistan/4234930.html">trend.az: внешняя торговля, январь–август 2026</a></li>
+<li><a href="https://www.trend.az/casia/uzbekistan/4219227.html">trend.az: цель $30 млрд, 31 августа 2026</a></li>
+<li><a href="https://it.tradingeconomics.com/china/exports/uzbekistan">trading economics: экспорт китая в узбекистан</a></li>
+<li><a href="https://id.tradingeconomics.com/china/imports/uzbekistan">trading economics: импорт китая из узбекистана</a></li>
+<li><a href="https://24.kg/en/article/china-kyrgyzstan-uzbekistan-railway-construction-targets-for-end-of-2026">24.kg: железная дорога, план на конец 2026</a></li>
+<li><a href="https://eurasianet.org/china-expands-its-presence-in-uzbekistan">eurasianet: китайские компании в узбекистане</a></li>
+<li><a href="https://www.oecd.org/en/publications/roadmap-for-sustainable-investment-policy-reforms-in-uzbekistan_20865f29-en/full-report/trade-investment-nexus-in-uzbekistan_e1a99a67.html">оэср: торговля и инвестиции в узбекистане</a></li>
+</ul>
+<footer>цифры могут обновляться: статистика публикуется ежемесячно.</footer>
+</section>
+
+</main>
+<script>
+(function(){
+var b=document.getElementById("th"),r=document.documentElement;
+b.addEventListener("click",function(){
+var d=r.getAttribute("data-theme");
+var cur=d||(window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");
+r.setAttribute("data-theme",cur==="dark"?"light":"dark");
+});
+})();
+</script>
+</body>
+</html>
